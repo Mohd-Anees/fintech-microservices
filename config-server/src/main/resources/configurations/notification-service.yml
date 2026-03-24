@@ -1,0 +1,16 @@
+spring:
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: mdanees3790@gmail.com
+    password: vulmpubugatrjddo
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+
+fast2sms:
+  api-key: 7xQLoj0AmWsPOeJzcKDNf15Z3H6InvF2bpVkdi4gruC8atMhyXi2uwYgUI9E6PQTf0GyxLthacm1D37n
